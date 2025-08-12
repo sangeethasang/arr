@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods Demo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="array">
+    <h2>JavaScript Array Methods</h2>
+    <p> Array: <span id="Array"></span></p>
+    <input type="number" id="userValue" placeholder="Enter a value">
+    <div class="button-grid">
+        <button onclick="demoPush()">Push</button>
+        <button onclick="demoPop()">Pop</button>
+        <button onclick="demoUnshift()">Unshift</button>
+        <button onclick="demoShift()">Shift</button>
+        <!-- <button onclick="demoMap()">Map</button> -->
+         <button onclick="demoReduce()">reduce</button>
+        <button onclick="demoFilter()">Filter</button>
+        <button onclick="demoFind()">Find</button>
+        <button onclick="demoSort()">Sort</button>
+        <button onclick="demoReverse()">Reverse</button>
+        <!-- <button onclick="demoIncludes()">Includes</button> -->
+        <button onclick="demoDelete()">delete</button>
+        <button onclick="demoSlice()">Slice</button>
+        <button onclick="demoSplice()">Splice</button>
+        <button onclick="demoConcat()">Concat</button>
+        <button onclick="demoToString()">toString</button>
+    </div>
+
+    <div id="output">Click a button to see the result.</div>
+</body>
+<script src="./script.js"></script>
+</html>
